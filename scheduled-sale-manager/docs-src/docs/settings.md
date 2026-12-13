@@ -11,11 +11,11 @@ Choose how sale prices reach your store:
 - **Calculate prices on the fly (default). Never stored in the database**
 - **Write sale prices to the product database while a sale is active**
 
-Each option is a card with a short explanation; the database option also carries a red warning. Live mode is right for most stores. Read [Pricing modes](/docs/pricing-modes) before you switch: changing this setting rewrites or restores the prices of every product that's on sale, as soon as you save.
+Each option is a card with a short explanation; the database option also carries a warning. Live mode is right for most stores. Read [Pricing modes](/docs/pricing-modes) before you switch: changing this setting rewrites or restores the prices of every product that's on sale, as soon as you save.
 
 ## Uninstallation
 
-**Delete data when uninstalling.** *Delete all sales and plugin settings when the plugin is deleted.* Off by default, so your sales are kept if you delete the plugin and install it again later. See [Deactivating and uninstalling](/docs/uninstalling) for exactly what's removed.
+**Delete data when uninstalling.** *Delete all sales and plugin settings when the plugin is deleted. Product prices are never deleted: in database mode, deactivate the plugin first so the original prices are restored.* Off by default, so your sales are kept if you delete the plugin and install it again later. Deactivating never deletes anything: in database mode it only restores your original prices. See [Deactivating and uninstalling](/docs/uninstalling) for exactly what's removed.
 
 ## Debugging
 

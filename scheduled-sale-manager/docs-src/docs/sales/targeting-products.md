@@ -34,7 +34,7 @@ For variable products, each variation is checked on its own attribute values. A 
 
 ### Product age
 
-Set an age as a number and a unit, from minutes to years: **Products older than** *30* *Day(s)*. The age counts from the product's publication date.
+Set an age as a whole number (0 or more) and a unit, from minutes to years: **Products older than** *30* *Day(s)*. The age counts from the product's publication date.
 
 - **Include by product age** matches products published *more than* that long ago, for example to discount older stock.
 - **Exclude by product age** leaves those out, so combined with **Everything** it targets **new arrivals**: everything published within the last 30 days.

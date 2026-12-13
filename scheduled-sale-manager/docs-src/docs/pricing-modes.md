@@ -85,5 +85,5 @@ Use **live mode** if:
 
 Consider **database mode** if:
 
-- other software reads your prices straight from the database and needs to see sale prices; and
+- other software reads your prices straight from the database and needs to see sale prices, or a plugin that changes prices, such as a currency switcher, shows wrong sale prices in live mode; and
 - you're comfortable with your product price fields being changed while sales run.

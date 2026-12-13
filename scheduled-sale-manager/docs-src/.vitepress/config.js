@@ -13,7 +13,7 @@ export default defineConfig({
   ],
   themeConfig: {
     logo: { light: '/logo-light.svg', dark: '/logo-dark.svg', alt: '' },
-    siteTitle: 'Scheduled Sale Manager 2',
+    siteTitle: 'Scheduled Sale Manager',
     nav: [
       { text: 'Home', link: '/' },
       { text: 'Docs', link: '/docs/' },

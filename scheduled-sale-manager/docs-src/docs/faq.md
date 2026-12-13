@@ -56,6 +56,14 @@ Check these, in order:
 
 In the default live pricing mode, sale prices are calculated when a price is shown and never stored in your products. Anything that gets prices through WooCommerce sees the sale price, but software that reads prices straight from the database sees the regular price. That's expected. If you need such software to see sale prices, use [database pricing mode](/docs/pricing-modes#database-mode).
 
+### Does it work with multi-currency plugins?
+
+Sale prices are calculated in your store's own currency, the one set under **WooCommerce → Settings → General**. Your currency plugin then converts them like any other price, so customers see the sale in their currency. That includes **Fixed product price** and **Fixed product price reduction** amounts: you enter them in your store's currency, and they're converted too.
+
+Some currency plugins let you type in a separate price per currency for each product. Those hand-entered prices aren't changed by a sale.
+
+If a currency plugin shows wrong sale prices in the default live pricing mode, switch to [database pricing mode](/docs/pricing-modes#database-mode). It writes the sale price into your products, so a currency plugin converts it as it converts any other product price.
+
 ### Why does sorting or filtering by price ignore the sale price?
 
 In the default live pricing mode, WooCommerce's **Sort by price** and **price filter** use the regular price, because they read a price index in the database that live mode doesn't change. The product page, shop listings and cart all show the sale price. If shoppers need to sort or filter by sale price, use [database pricing mode](/docs/pricing-modes#database-mode), which writes the sale price into that index too.

@@ -73,6 +73,20 @@ Filter. The price after a sale's discounts have been applied.
 
 **Parameters:** `$price`, `$discounts`
 
+### `fnabssm-isolated-price-hooks`
+
+Filter. The WooCommerce price hooks the plugin reads in isolation when it looks up a product's base price, keyed by hook name, with the priority up to which their callbacks keep running. Callbacks at a later priority, such as a currency switcher's conversion, are set aside during the read, so a sale is calculated in the store's currency and converted once, afterwards. Applies in both pricing modes. Return an empty array to turn the isolation off.
+
+**Parameters:** `$hooks` (array of priorities keyed by hook name)
+
+```php
+// Let a plugin that changes regular prices at priority 20 count towards the sale's base price.
+add_filter( 'fnabssm-isolated-price-hooks', function( $hooks ) {
+	$hooks['woocommerce_product_get_regular_price'] = 20;
+	return $hooks;
+} );
+```
+
 ### `fnabssm-pricing-mode`
 
 Filter. The active pricing mode, `'live'` or `'database'`, overriding the setting.
@@ -111,7 +125,7 @@ Filter. As above, for the sale price specifically.
 
 ### `fnabssm-live-apply-price-filters` / `fnabssm-live-remove-price-filters`
 
-Actions. Fire when the plugin adds and removes its own price filters. The plugin toggles these around its internal price reads so its filters don't recurse; if you hook WooCommerce price filters yourself and see re-entrancy, these tell you when we are inside that window.
+Actions. Fire when the plugin adds and removes its own price filters. The plugin toggles these around its internal price reads (see [`fnabssm-isolated-price-hooks`](#fnabssm-isolated-price-hooks)) so its filters don't recurse; if you hook WooCommerce price filters yourself and see re-entrancy, these tell you when we are inside that window.
 
 ## Database pricing mode
 
@@ -322,7 +336,7 @@ add_filter( 'fnabssm-admin-picker-formats', function( $formats ) {
 | --- | --- | --- |
 | `fnabssm-settings` | filter | The settings field definitions |
 | `fnabssm-settings-tab-id` | filter | The tab's slug in the WooCommerce settings URL. Default `fnabssm` |
-| `fnabssm-pricing-mode-descriptions` | filter | The description text on each pricing-mode card |
+| `fnabssm-pricing-mode-descriptions` | filter | The description text under each pricing-mode option |
 
 ## Priority overrides
 
