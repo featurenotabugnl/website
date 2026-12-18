@@ -116,7 +116,7 @@ onUnmounted(() => {
       come back to.
     </p>
     <div class="lp-hero-actions">
-      <a class="lp-btn lp-btn-brand" href="#cta">Get the plugin</a>
+      <a class="lp-btn lp-btn-brand" href="https://woocommerce.com/products/scheduled-sale-manager/">Get the plugin</a>
       <a class="lp-btn lp-btn-alt" :href="withBase('/docs/')">Read the docs</a>
     </div>
   </div>
@@ -332,8 +332,7 @@ onUnmounted(() => {
   <div class="lp-container lp-narrow">
     <h2>Ready to schedule your first sale?</h2>
     <div class="lp-hero-actions">
-      <!-- TODO: point at the WooCommerce marketplace listing once it exists -->
-      <a class="lp-btn lp-btn-brand" href="#">Get it on WooCommerce.com</a>
+      <a class="lp-btn lp-btn-brand" href="https://woocommerce.com/products/scheduled-sale-manager/">Get it on WooCommerce.com</a>
       <a class="lp-btn lp-btn-alt" :href="withBase('/docs/basics/getting-started')">Getting started guide</a>
     </div>
     <p class="lp-fineprint">
